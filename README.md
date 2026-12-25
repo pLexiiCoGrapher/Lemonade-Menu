@@ -10,11 +10,19 @@ This repository holds no game files, game code or saves.
 
 ## Install
 
-1. Put `lemonade.dll` in the `mods` folder beside `vodka.exe`. Make the folder if there is none.
-2. Start the game as usual.
-3. Press **F8**, or **LB + View**.
+1. Download `lemonade.dll` (and optionally `SHA256SUMS.txt`) from **[GitHub Releases](https://github.com/pLexiiCoGrapher/Lemonade-Menu/releases)**.
+   - *(Optional)* Verify the download hash in PowerShell:
+     ```powershell
+     Get-FileHash -Algorithm SHA256 .\lemonade.dll
+     ```
+     Compare the output against `SHA256SUMS.txt` from the same release.
+2. Put `lemonade.dll` in the `mods` folder:
+   - **With VODKA:** drop `lemonade.dll` into the `mods` folder beside `vodka.exe` (create the `mods` folder if there is none).
+   - **With other compatible runners (e.g. `larp` forks):** drop `lemonade.dll` into the runner's `mods` folder beside the runner executable. No special runner build is required—any runner that loads DLLs from `mods\` works.
+3. Start the game as usual.
+4. Press **F8**, or **LB + View**.
 
-To remove it, close the game and delete the file.
+To remove it, close the game and delete `lemonade.dll` (and optionally `lemonade.ini` and `lemonade.log`).
 
 ## Keys
 
